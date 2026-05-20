@@ -1,0 +1,19 @@
+{
+  "provider": "ollama",
+  "models": [
+    {
+      "name": "embeddinggemma:300m",
+      "display_name": "Embedding Gemma 300M",
+      "dimensions": 768,
+      "api_key_env": "",
+      "base_url": "http://localhost:11434/v1",
+      "max_tokens": 8191,
+      "cost_per_1m_tokens": 0,
+      "enabled": true
+    }
+  ],
+  "active_model": "embeddinggemma:300m",
+  "fallback_model": "embeddinggemma:300m",
+  "cache_embeddings": true,
+  "cache_dir": "~/.skills-search-mcp/embeddings"
+}
